@@ -1,0 +1,6 @@
+{
+  "name": "NumberSpeak",
+  "description": "Arithmetic calculator that translates numbers into words in English, Urdu, and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
